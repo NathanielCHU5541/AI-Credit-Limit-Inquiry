@@ -1,0 +1,11 @@
+# Compiled binaries & release archives
+QuotaGlass.exe
+dist/
+*.zip
+*.tmp
+
+# Local user data (never commit)
+settings.json
+live-cache.json
+usage-cache.json
+*.log
